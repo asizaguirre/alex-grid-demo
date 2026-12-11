@@ -17,6 +17,14 @@ O AlEx Grid é a plataforma multi-delivery com IA para comércios que vendem por
 
 A demonstração roda com dados fictícios, sem cadastro. Explore a interface completa.
 
+## 💎 Planos e contratação
+
+Monte sua cotação com custo mensal na página de planos:
+**https://asizaguirre.github.io/alex-grid-demo/#/planos**
+
+Escolha o plano e as opções e envie a solicitação. Após a confirmação do pagamento,
+publicamos a plataforma com a identidade visual do seu comércio.
+
 ## 🔑 Solicitar acesso à plataforma
 
 O acesso à plataforma é liberado pelo administrador após aprovação. Para solicitar, envie um e-mail para **asizaguirre@gmail.com** com:
