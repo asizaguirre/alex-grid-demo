@@ -1,6 +1,6 @@
 
-const CACHE_NAME = "alex-grid-1sdpeyu";
-const PRECACHE = ["./","./index.html","./manifest.json","./assets/index-B2oze3EA.js","./assets/index-CalpPq8P.css"];
+const CACHE_NAME = "alex-grid-17ndejk";
+const PRECACHE = ["./","./index.html","./manifest.json","./assets/index-DGqxgFTv.js","./assets/index-CalpPq8P.css"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(PRECACHE)));
   self.skipWaiting();
