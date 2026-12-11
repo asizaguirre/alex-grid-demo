@@ -6,6 +6,7 @@ O AlEx Grid é a plataforma multi-delivery com IA para comércios que vendem por
 
 - **Hub de plataformas** — uma única conta por parceiro servindo múltiplas filiais
 - **Cardápio unificado** — cadastro interno com publicação direta nos parceiros via API oficial
+- **Produção & Estoque** — ficha técnica, consumo de insumos por venda/produção, custo e margem
 - **Kanban de pedidos em tempo real** — WebSocket, atualização a cada 15 s
 - **IA nativa** — LLM local (Ollama) + RAG vetorial, agentes editáveis por papel, otimização de preços e estudo de mercado
 - **Menu público gamificado** — página compartilhável com atendimento por voz e texto
