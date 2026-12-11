@@ -40,6 +40,20 @@ O acesso à plataforma é liberado pelo administrador após aprovação. Para so
 - Número de filiais
 - Nome e telefone do responsável
 
+## Arquitetura flexível de publicação
+
+O mesmo sistema é publicado de várias formas, sem mudar o código — cada camada
+(painel, servidor, banco e IA) é independente e se conecta por configuração:
+
+- **Demonstração** (esta página): site estático gratuito, dados fictícios.
+- **Produção leve** (já em operação): painel em CDN global
+  (https://alex-grid.pages.dev), servidor e banco gerenciados, IA por API.
+- **Produção dedicada**: servidor exclusivo com IA local e automações,
+  publicado com a identidade visual do comércio.
+
+Começa leve e migra para dedicado quando o volume pedir — mesmas telas,
+mesmos dados, só muda a infraestrutura.
+
 ## Autor
 
 **Alam Saldivar Izaguirre** — Tech Lead Java / Arquiteto de Software
