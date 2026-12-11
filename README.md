@@ -26,8 +26,8 @@ A demonstração roda com dados fictícios, sem cadastro. Explore a interface co
 Monte sua cotação com custo mensal na página de planos:
 **https://asizaguirre.github.io/alex-grid-demo/#/planos**
 
-Escolha o plano e as opções e envie a solicitação. Após a confirmação do pagamento,
-publicamos a plataforma com a identidade visual do seu comércio.
+Escolha o plano e as opções e envie a solicitação pelo WhatsApp ou por e-mail.
+Após a confirmação do pagamento, publicamos a plataforma com a identidade visual do seu comércio.
 
 ## 🔑 Solicitar acesso à plataforma
 
