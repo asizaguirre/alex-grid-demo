@@ -11,6 +11,10 @@ O AlEx Grid é a plataforma multi-delivery com IA para comércios que vendem por
 - **Menu público gamificado** — página compartilhável com atendimento por voz e texto
 - **Todos os canais** — Web/PWA, Android, Desktop e CLI
 
+> O objetivo do AlEx Grid é unificar todas as formas de entrega do comércio em um único lugar.
+> As assinaturas e contratos com cada plataforma de delivery são de responsabilidade do contratante,
+> que mantém suas contas de parceiro e conecta as credenciais na plataforma.
+
 ## ▶️ Experimente a demonstração
 
 **https://asizaguirre.github.io/alex-grid-demo/**
